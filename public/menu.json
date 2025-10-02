@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Croissant",
+    "price": "pkr 500",
+    "description": "Buttery and flaky.",
+    "image": "/images/5.webp",
+    "category": "Pastries"
+  },
+  {
+    "name": "Chocolate Cake",
+    "price": "pkr 800",
+    "description": "Rich chocolate delight.",
+    "image": "/images/6.webp",
+    "category": "Cakes"
+  },
+  {
+    "name": "Sourdough Bread",
+    "price": "pkr 600",
+    "description": "Freshly baked with a tangy flavor.",
+    "image": "/images/7.jpeg",
+    "category": "Breads"
+  },
+  {
+    "name": "Blueberry Muffin",
+    "price": "pkr 200",
+    "description": "Soft muffin filled with blueberries.",
+    "image": "/images/8.jpg",
+    "category": "Pastries"
+  },
+  {
+    "name": "Latte",
+    "price": "pkr 400",
+    "description": "Smooth espresso with steamed milk.",
+    "image": "/images/9.jpg",
+    "category": "Beverages"
+  },
+  {
+    "name": "Cheesecake",
+    "price": "pkr 1000",
+    "description": "Creamy and topped with strawberries.",
+    "image": "/images/10.jpg",
+    "category": "Desserts"
+  },
+  {
+    "name": "Cappuccino",
+    "price": "pkr 700",
+    "description": "Espresso with frothy milk foam.",
+    "image": "/images/11.webp",
+    "category": "Beverages"
+  },
+  {
+    "name": "Avocado Toast",
+    "price": "pkr 500",
+    "description": "Toasted sourdough topped with fresh avocado.",
+    "image": "/images/12.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Club Sandwich",
+    "price": "pkr 400",
+    "description": "Triple layered sandwich with chicken, lettuce, and mayo.",
+    "image": "/images/13.jpg",
+    "category": "Sandwiches"
+  },
+  {
+    "name": "Pancakes",
+    "price": "pkr 1000",
+    "description": "Fluffy pancakes served with maple syrup.",
+    "image": "/images/14.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "name": "Fruit Tart",
+    "price": "pkr 300",
+    "description": "Fresh fruits on a creamy custard base.",
+    "image": "/images/15.webp",
+    "category": "Desserts"
+  }
+]
+
